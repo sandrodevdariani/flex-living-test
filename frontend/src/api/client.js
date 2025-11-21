@@ -1,5 +1,8 @@
 const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || "http://localhost:8000";
 
+// Debug: Log the API base URL (remove in production if needed)
+console.log("API_BASE_URL:", API_BASE_URL);
+
 const jsonFetch = async (path, options = {}) => {
   const url = `${API_BASE_URL}${path}`;
   const response = await fetch(url, {
