@@ -1,0 +1,92 @@
+[
+  {
+    "id": 7453,
+    "listingId": 201,
+    "listingName": "2B N1 A - 29 Shoreditch Heights",
+    "channel": "Airbnb",
+    "type": "host-to-guest",
+    "status": "published",
+    "rating": 9.8,
+    "publicReview": "Shane and family are wonderful! Would definitely host again :)",
+    "reviewCategory": [
+      { "category": "cleanliness", "rating": 10 },
+      { "category": "communication", "rating": 10 },
+      { "category": "respect_house_rules", "rating": 10 }
+    ],
+    "submittedAt": "2023-08-21 22:45:14",
+    "guestName": "Shane Finkelstein"
+  },
+  {
+    "id": 7454,
+    "listingId": 201,
+    "listingName": "2B N1 A - 29 Shoreditch Heights",
+    "channel": "Booking.com",
+    "type": "guest-to-host",
+    "status": "published",
+    "rating": 8.7,
+    "publicReview": "Great location and responsive host, but the Wi-Fi was spotty at night.",
+    "reviewCategory": [
+      { "category": "cleanliness", "rating": 9 },
+      { "category": "communication", "rating": 8 },
+      { "category": "accuracy", "rating": 9 },
+      { "category": "wifi", "rating": 6 }
+    ],
+    "submittedAt": "2023-09-11 15:05:02",
+    "guestName": "Angela P."
+  },
+  {
+    "id": 9001,
+    "listingId": 312,
+    "listingName": "Canal View Loft - Amsterdam",
+    "channel": "Airbnb",
+    "type": "guest-to-host",
+    "status": "published",
+    "rating": 9.2,
+    "publicReview": "Stylish loft with gorgeous views. Could use clearer check-in instructions.",
+    "reviewCategory": [
+      { "category": "cleanliness", "rating": 9 },
+      { "category": "communication", "rating": 7 },
+      { "category": "location", "rating": 10 },
+      { "category": "checkin", "rating": 7 }
+    ],
+    "submittedAt": "2023-07-05 08:33:21",
+    "guestName": "Jonas Vermeer"
+  },
+  {
+    "id": 9002,
+    "listingId": 312,
+    "listingName": "Canal View Loft - Amsterdam",
+    "channel": "Vrbo",
+    "type": "guest-to-host",
+    "status": "pending",
+    "rating": 7.5,
+    "publicReview": "Loft was clean but noisy on weekends. Host compensated with late checkout.",
+    "reviewCategory": [
+      { "category": "cleanliness", "rating": 8 },
+      { "category": "communication", "rating": 9 },
+      { "category": "location", "rating": 6 },
+      { "category": "value", "rating": 7 }
+    ],
+    "submittedAt": "2023-11-02 20:15:55",
+    "guestName": "Marina Costa"
+  },
+  {
+    "id": 5010,
+    "listingId": 150,
+    "listingName": "SoMa Studio - San Francisco",
+    "channel": "Airbnb",
+    "type": "guest-to-host",
+    "status": "published",
+    "rating": 8.9,
+    "publicReview": "Compact studio but spotless. Street noise noticeable; earplugs helped.",
+    "reviewCategory": [
+      { "category": "cleanliness", "rating": 10 },
+      { "category": "communication", "rating": 9 },
+      { "category": "location", "rating": 8 },
+      { "category": "noise", "rating": 5 }
+    ],
+    "submittedAt": "2023-10-14 12:11:47",
+    "guestName": "Lena Ortiz"
+  }
+]
+
